@@ -9,7 +9,7 @@ Original WGS84 coordinates, OSM object IDs, versions, timestamps, approximate
 GCJ-02 generated coordinates, and campus-guide annotations are distributed in:
 miniprogram/data/campus-map-places-source.json
 miniprogram/data/campus-map-places.ts
-Public source: https://github.com/matchallcode/swu-busmini
+Public source: https://github.com/Maximora-byte/swu-busmini
 
 OSM mapping is a community map reference, not a field survey or verified
 building entrance. Geometry bounds centers may not be entrances. Campus-guide
